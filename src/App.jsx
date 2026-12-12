@@ -27,7 +27,7 @@ const education = [
   <strong>12 Puskesmas</strong>
 
   • Puskesmas Caringin
-  <a href="https://www.google.com/maps/search/?api=1&query=Puskesmas+Caringin+Bandung" target="_blank" rel="noopener noreferrer">Jl. Caringin No. 103, Babakan Cipara  ↗</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=Puskesmas+Caringin+Bandung" target="_blank" rel="noopener noreferrer">Jl. Caringin No. 103, Babakan Ciparay  ↗</a>
 
   • Puskesmas Cibiru
   <a href="https://www.google.com/maps/search/?api=1&query=Puskesmas+Cibiru+Bandung" target="_blank" rel="noopener noreferrer">Jl. Manisi No. 87, Cipadung ↗</a>
@@ -150,10 +150,211 @@ const events = [
   {title:'Koordinasi dan penguatan kader WPA',type:'Kegiatan WPA',date:'Agenda akan diumumkan',place:'Bandung Kulon',note:'Informasi kegiatan ditampilkan setelah jadwal dikonfirmasi oleh pengelola.'},
   {title:'Kampanye Hari AIDS Sedunia',type:'Kampanye',date:'1 Desember',place:'Bandung Kulon',note:'Rangkaian kegiatan dan informasi partisipasi akan diumumkan melalui kanal resmi.'}
 ];
+// Old Code for "Direktori Layanan"
+// const services = [
+//   ...['Puskesmas Caringin','Puskesmas Cibiru','Puskesmas Cipamokolan','Puskesmas Garuda','Puskesmas Kopo','Puskesmas Ibrahim Adjie','Puskesmas Padasuka','Puskesmas Pasundan','Puskesmas Salam','Puskesmas Talaga Bodas','Puskesmas Puter','Puskesmas Cibuntu'].map(name=>({name,area:'Kota Bandung',detail:'Tercantum dalam daftar fasilitas pengobatan untuk ODHIV pada leaflet KPA Kota Bandung TA 2026 (per Maret 2026). Konfirmasi layanan, jadwal, dan mekanisme rujukan sebelum berkunjung.'})),
+//   ...['Klinik Utama Cibadak','Klinik Mawar PKBI','RS Advent','RS Al Islam','RSU Bungsu','RS Immanuel','RS Kebon Jati','RS Muhammadiyah','RS Paru Rotinsulu','RS Bhayangkara Sartika Asih','RS Santosa Bandung Central','RS Pindad','RS Santo Borromeus','RS Santo Yusuf','RSAU dr. Salamun','RSUP dr. Hasan Sadikin','RSUD Kota Bandung','RSUD Bandung Kiwari','RSU Hermina Pasteur'].map(name=>({name,area:'Kota Bandung',detail:'Tercantum dalam daftar fasilitas pengobatan untuk ODHIV pada leaflet KPA Kota Bandung TA 2026 (per Maret 2026). Konfirmasi layanan, jadwal, dan mekanisme rujukan sebelum berkunjung.'}))
+// ];
+// New Code for "Direktori Layanan"
 const services = [
-  ...['Puskesmas Caringin','Puskesmas Cibiru','Puskesmas Cipamokolan','Puskesmas Garuda','Puskesmas Kopo','Puskesmas Ibrahim Adjie','Puskesmas Padasuka','Puskesmas Pasundan','Puskesmas Salam','Puskesmas Talaga Bodas','Puskesmas Puter','Puskesmas Cibuntu'].map(name=>({name,area:'Kota Bandung',detail:'Tercantum dalam daftar fasilitas pengobatan untuk ODHIV pada leaflet KPA Kota Bandung TA 2026 (per Maret 2026). Konfirmasi layanan, jadwal, dan mekanisme rujukan sebelum berkunjung.'})),
-  ...['Klinik Utama Cibadak','Klinik Mawar PKBI','RS Advent','RS Al Islam','RSU Bungsu','RS Immanuel','RS Kebon Jati','RS Muhammadiyah','RS Paru Rotinsulu','RS Bhayangkara Sartika Asih','RS Santosa Bandung Central','RS Pindad','RS Santo Borromeus','RS Santo Yusuf','RSAU dr. Salamun','RSUP dr. Hasan Sadikin','RSUD Kota Bandung','RSUD Bandung Kiwari','RSU Hermina Pasteur'].map(name=>({name,area:'Kota Bandung',detail:'Tercantum dalam daftar fasilitas pengobatan untuk ODHIV pada leaflet KPA Kota Bandung TA 2026 (per Maret 2026). Konfirmasi layanan, jadwal, dan mekanisme rujukan sebelum berkunjung.'}))
+  ...[
+    {name:'Puskesmas Caringin',
+     address:'Jl. Caringin No. 103, Babakan Ciparay, Kec. Babakan Ciparay, Kota Bandung 40223',
+     area:'https://maps.app.goo.gl/YqfKL2NMc8tQg1b5A',
+     detail:'Berada di kawasan Babakan Ciparay dan menjadi salah satu fasilitas pelayanan kesehatan primer bagi masyarakat di wilayah tersebut. Menyediakan pelayanan kesehatan dasar, termasuk pemeriksaan umum, kesehatan gigi, serta layanan kesehatan ibu dan anak.'
+    },
+    {name:'Puskesmas Cibiru',
+     address:'Jl. Manisi No. 87, Cipadung, Kec. Cibiru, Kota Bandung 40615',
+     area:'https://maps.app.goo.gl/hfW7j5rppKxhrVHHA',
+     detail:'Dikenal sebagai salah satu Puskesmas yang pernah dikukuhkan sebagai Puskesmas Santun Lansia Kota Bandung. Memiliki perhatian terhadap pelayanan kesehatan yang ramah bagi kelompok lanjut usia.'
+    },
+    {name:'Puskesmas Cipamokolan',
+     address:'Jl. Cipamokolan No. 123, Rancasari, Kec. Rancasari, Kota Bandung 40223',
+     area:'https://maps.app.goo.gl/pgoP13xBvRW6gbiZA',
+     detail:'Melayani masyarakat Kecamatan Rancasari dengan perhatian pada pelayanan kesehatan keluarga, termasuk kesehatan ibu dan anak serta pelayanan persalinan.'
+    },
+    {name:'Puskesmas Garuda',
+     address:'Jl. Garuda No. 123, Rancasari, Kec. Rancasari, Kota Bandung 40223',
+     area:'https://maps.app.goo.gl/cffFaBVgWsYoTSXB8',
+     detail:'Memiliki karakteristik pelayanan persalinan melalui fasilitas PONED (Pelayanan Obstetri Neonatal Emergensi Dasar), yang mendukung penanganan awal kegawatdaruratan ibu dan bayi.'
+    },
+    {name:'Puskesmas Kopo',
+     address:'Jl. Raya Kopo No. 123, Kec. Kopo, Kota Bandung 40223',
+     area:'https://maps.app.goo.gl/fw3USQ9UuNCkVP5y5',
+     detail:'Berada di koridor Jalan Raya Kopo dan memiliki cakupan pelayanan kesehatan masyarakat yang beragam. Puskesmas ini juga pernah memperoleh pengakuan atas kinerja pelayanan tingkat Provinsi Jawa Barat pada 2011.'
+    },
+    {name:'Puskesmas Ibrahim Adjie',
+     address:'Jl. Ibrahim Adjie No. 123, Kec. Batununggal, Kota Bandung 40223',
+     area:'https://maps.app.goo.gl/VW2gS31nPmjZVFQQ6',
+     detail:'Berada di kawasan Batununggal dan dikenal memiliki pendekatan pelayanan berbasis masyarakat. Salah satu kegiatan yang ditampilkan adalah pelayanan kesehatan keliling atau Puskesmas Keliling.'
+    },
+    {name:'Puskesmas Padasuka',
+     address:'Jl. Padasuka No. 123, Kec. Padasuka, Kota Bandung 40223',
+     area:'https://maps.app.goo.gl/TWs8EkjdHi9ozUMu9',
+     detail:'Menjadi fasilitas kesehatan primer bagi masyarakat kawasan Padasuka dan sekitarnya, dengan peran dalam pelayanan kesehatan dasar serta berbagai program kesehatan berbasis masyarakat.'
+    },
+    {name:'Puskesmas Pasundan',
+     address:'Jl. Pasundan No. 123, Kec. Regol, Kota Bandung 40223',
+     area:'https://maps.app.goo.gl/p2t7SKW8Jq2yvo6m8',
+     detail:'	Berada di kawasan Regol, tepatnya Jalan Pasundan. Menjadi salah satu akses pelayanan kesehatan masyarakat di kawasan perkotaan Bandung bagian selatan.'
+    },
+    {name:'Puskesmas Salam',
+     address:'Jl. Salam No. 123, Kec. Bandung Wetan, Kota Bandung 40223',
+     area:'https://maps.app.goo.gl/E7gBvKnRpBna9p7d9',
+     detail:'Berada di kawasan Bandung Wetan dan menjadi fasilitas pelayanan kesehatan primer bagi masyarakat di sekitarnya, dengan pelayanan kesehatan dasar dan program kesehatan masyarakat.'
+    },
+    {name:'Puskesmas Talaga Bodas',
+     address:'Jl. Talaga Bodas No. 123, Kec. Lengkong, Kota Bandung 40223',
+     area:'https://maps.app.goo.gl/6QSN49ae7xNHrxcg7',
+     detail:'Berlokasi di kawasan Lengkong, Jalan Talaga Bodas. Menjadi salah satu titik akses pelayanan kesehatan dasar bagi masyarakat di kawasan Bandung bagian selatan.'
+    },
+    {name:'Puskesmas Puter',
+     address:'Jl. Puter No. 123, Kec. Cidadap, Kota Bandung 40223',
+     area:'https://maps.app.goo.gl/4Co6SG7rWf4nhKYu6',
+     detail:'Berada di kawasan Coblong dan menjadi salah satu fasilitas pelayanan kesehatan primer bagi masyarakat Bandung bagian utara, termasuk pelayanan kesehatan individu dan masyarakat.'
+    },
+    {name:'Puskesmas Cibuntu',
+     address:'Jl. Cibuntu No. 123, Kec. Cibiru, Kota Bandung 40615',
+     area:'https://maps.app.goo.gl/41JNhdQQcqFTeUWr5',
+     detail:'	Berdiri sejak 1978 dan menjadi salah satu fasilitas kesehatan yang memiliki perjalanan panjang dalam melayani masyarakat Bandung Kulon. Pernah membawahi wilayah kerja Cibuntu, Cijerah, dan Cigondewah sebelum dilakukan pemekaran wilayah kerja pada 2018. Saat ini menerapkan pendekatan Integrasi Layanan Primer (ILP) berbasis siklus hidup.'
+    }
+  ].map((service) => ({
+    name: service.name,
+    area: <a href={service.area} target="_blank" rel="noopener noreferrer">{service.address || "Lihat Lokasi"}</a>,
+    detail: service.detail
+  })),
+  ...[
+    {
+      name: "Klinik Utama Cibadak",
+      address: "Jl. Cibadak No. 214, Kota Bandung",
+      area:'https://maps.app.goo.gl/JvBG5J224WghGKbU8',
+      detail:'	Klinik utama di Jalan Cibadak yang terdaftar sebagai fasilitas pelayanan kesehatan tingkat utama dengan layanan rawat inap. Memiliki cakupan pelayanan seperti konsultasi medis, skrining, pemeriksaan laboratorium, radiologi, dan pelayanan spesialistik.'
+    },
+    {
+      name: "Klinik Mawar PKBI",
+      address: "Jl. Pasir Kaliki No. 26, Andir, Kota Bandung",
+      area:'https://maps.app.goo.gl/GPGQVpVJRoQ5EW3S6',
+      detail:'Klinik yang berada di bawah naungan Perkumpulan Keluarga Berencana Indonesia (PKBI). Memiliki perhatian khusus terhadap kesehatan reproduksi dan penanggulangan IMS/HIV/AIDS, termasuk konseling HIV, pemeriksaan IMS, dukungan sosial, serta pendampingan dengan memperhatikan kerahasiaan klien.'
+    },
+    {
+      name: "RS Advent",
+      address: "Jl. Cihampelas No. 161, Kota Bandung",
+      area:'https://maps.app.goo.gl/AotKXWpSX23n8b64A',
+      detail:'Memiliki sejarah sejak 1950 dan didirikan oleh dokter Donald N. Holm. Rumah sakit ini awalnya beroperasi dengan kapasitas 24 tempat tidur sebelum berkembang menjadi salah satu rumah sakit umum di Kota Bandung.'
+    },
+    {
+      name: "RS Al Islam",
+      address: "Jl. Soekarno-Hatta No. 644, Kota Bandung",
+      area:'https://maps.app.goo.gl/JZrac21WpCVYZztq8',
+      detail:'Berawal dari pelayanan rumah sakit yang dibuka pada 1 Agustus 1990. Memiliki sejumlah layanan unggulan, di antaranya kateterisasi jantung, penanganan stroke, hemodialisis, dan kemoterapi.'
+    },
+    {
+      name: "RSU Bungsu",
+      address: "Jl. Veteran No. 6, Sumur Bandung, Kota Bandung",
+      area:'https://maps.app.goo.gl/QdVFqQZgL6kPuSV86',
+      detail:'Rumah sakit umum yang menjadi salah satu fasilitas pelayanan kesehatan di Kota Bandung, menyediakan akses pemeriksaan, perawatan, dan penanganan medis bagi masyarakat.'
+    },
+    {
+      name: "RS Immanuel",
+      address: "Jl. Kopo No. 161, Kota Bandung",
+      area:'https://maps.app.goo.gl/JL7vyhTRFWykf3VM6',
+      detail:'Memiliki sejarah panjang sejak 1910 dan berakar dari pelayanan kesehatan yang berkembang bersama pendidikan keperawatan. Kini menjadi rumah sakit umum dengan berbagai layanan spesialis dan fasilitas penunjang medis.'
+    },
+    {
+      name: "RS Kebon Jati",
+      address: "Jl. Kebon Jati No. 152, Andir, Kota Bandung",
+      area:'https://maps.app.goo.gl/xJ1mCKwpYewiuChw8',
+      detail:'Berawal sekitar 1943 dengan nama Chung Hua Ie Yuen, didirikan oleh perkumpulan masyarakat Tionghoa. Memiliki sejarah panjang dalam pelayanan kesehatan di Bandung dan terus berkembang dengan berbagai layanan medis.'
+    },
+    {
+      name: "RS Muhammadiyah",
+      address: "Jl. KH Ahmad Dahlan No. 53, Kota Bandung",
+      area:'https://maps.app.goo.gl/DQk5tVJnFHLPa9mF8',
+      detail:'Rumah sakit yang mengusung nilai pelayanan Islami dan berada dalam lingkungan pelayanan kesehatan Muhammadiyah. Menyediakan berbagai pelayanan medis, poliklinik spesialis, serta layanan kegawatdaruratan.'
+    },
+    {
+      name: "RS Paru Rotinsulu",
+      address: "Jl. Bukit Jarian No. 40, Cidadap, Kota Bandung",
+      area:'https://maps.app.goo.gl/qRWZo7fUs1gGsDg2A',
+      detail:'Memiliki sejarah sejak 1935 sebagai Sanatorium Solsana. Saat ini dikenal sebagai rumah sakit rujukan dengan fokus khusus pada kesehatan paru, termasuk penanganan tuberkulosis, asma, PPOK, dan penyakit paru lainnya.'
+    },
+    {
+      name: "RS Bhayangkara Sartika Asih",
+      address: "Jl. Moh. Toha No. 369, Kota Bandung",
+      area:'https://maps.app.goo.gl/tkyrJh9zL8w9nhHy7',
+      detail:'Rumah sakit di bawah institusi Kepolisian Republik Indonesia yang memberikan pelayanan kesehatan bagi anggota Polri, keluarga, dan masyarakat umum. Memiliki karakteristik pelayanan yang berkaitan dengan kesehatan kepolisian dan kedokteran forensik.'
+    },
+    {
+      name: "RS Santosa Bandung Central",
+      address: "Jl. Kebon Jati No. 38, Kota Bandung",
+      area:'https://maps.app.goo.gl/kzePrgCNUYAwKZvr7',
+      detail:'Rumah sakit umum kelas A yang menyediakan berbagai layanan medis dan spesialisasi. Memiliki cakupan pelayanan yang luas, mulai dari kesehatan dasar hingga penanganan medis lanjutan.'
+    },
+    {
+      name: "RS Pindad",
+      address: "Jl. Gatot Subroto No. 517, Kiaracondong, Kota Bandung",
+      area:'https://maps.app.goo.gl/KWLxLhRYosEzS988A',
+      detail:'Berawal dari fasilitas pelayanan kesehatan yang berkaitan dengan lingkungan PT Pindad, kemudian berkembang menjadi rumah sakit umum yang melayani masyarakat luas dengan berbagai layanan medis.'
+    },
+    {
+      name: "RS Santo Borromeus",
+      address: "Jl. Ir. H. Juanda No. 100, Coblong, Kota Bandung",
+      area:'https://maps.app.goo.gl/XBpbgTvWPfPp8y4M9',
+      detail:'Berdiri pada 18 September 1921 dan didirikan oleh enam biarawati dari Kongregasi Suster Cinta Kasih Santo Carolus Borromeus. Memiliki sejarah panjang dalam pelayanan kesehatan dan pernah meraih penghargaan Green Hospital tingkat nasional.'
+    },
+    {
+      name: "RS Santo Yusuf",
+      address: "Jl. Cikutra No. 7, Cibeunying Kidul, Kota Bandung",
+      area:'https://maps.app.goo.gl/EJpwMuRBh43NYCUQ8',
+      detail:'Berawal dari sebuah klinik sederhana pada 1932 yang didirikan untuk memberikan pelayanan kesehatan kepada masyarakat yang membutuhkan. Kemudian berkembang menjadi rumah sakit yang diresmikan pada 1937.'
+    },
+    {
+      name: "RSAU dr. Salamun",
+      address: "Jl. Ciumbuleuit No. 203, Kota Bandung",
+      area:'https://maps.app.goo.gl/ZbLKCDqnpJjdcXsY6',
+      detail:'Rumah sakit yang berada di bawah lingkungan TNI Angkatan Udara. Selain melayani personel TNI AU dan keluarganya, fasilitas ini juga memberikan pelayanan kesehatan kepada masyarakat umum.'
+    },
+    {
+      name: "RSUP dr. Hasan Sadikin",
+      address: "Jl. Pasteur No. 38, Sukajadi, Kota Bandung",
+      area:'https://maps.app.goo.gl/rb9FnG7Kpfukvtj56',
+      detail:'Merupakan rumah sakit milik Kementerian Kesehatan yang telah berdiri sejak 1923. Dikenal sebagai rumah sakit rujukan nasional di Jawa Barat sekaligus rumah sakit pendidikan utama Fakultas Kedokteran Universitas Padjadjaran.'
+    },
+    {
+      name: "RSUD Kota Bandung",
+      address: "Jl. Rumah Sakit No. 22, Cinambo, Kota Bandung",
+      area:'https://maps.app.goo.gl/XHT1YVhSXaqYVnz86',
+      detail:'Rumah sakit milik Pemerintah Kota Bandung yang memberikan pelayanan kesehatan bagi masyarakat. Memiliki berbagai layanan spesialis, fasilitas rawat inap, serta layanan penunjang diagnostik.'
+    },
+    {
+      name: "RSUD Bandung Kiwari",
+      address: "Jl. K.H. Wahid Hasyim No. 311, Bojongloa Kidul, Kota Bandung",
+      area:'https://maps.app.goo.gl/d4vEBZAJGqKt1GjV8',
+      detail:'Rumah sakit milik Pemerintah Kota Bandung yang menjadi bagian dari fasilitas pelayanan kesehatan publik. Menyediakan berbagai pelayanan medis untuk mendukung kebutuhan kesehatan masyarakat Kota Bandung.'
+    },
+    {
+      name: "RSU Hermina Pasteur",
+      address: "Jl. Dr. Djunjunan No. 107, Sukajadi, Kota Bandung",
+      area:'https://maps.app.goo.gl/Xcb91mzFJ3tpLM3E6',
+      detail:'Bagian dari jaringan Rumah Sakit Hermina yang menyediakan pelayanan kesehatan umum dan berbagai layanan spesialis. Memiliki salah satu layanan yang menarik, yaitu Sport & Body Performance Clinic untuk mendukung pemeriksaan dan pemulihan kondisi fisik.'
+    }
+  ].map((service) => ({
+    name: service.name,
+    area: <a href={service.area} target="_blank" rel="noopener noreferrer">{service.address || "Lihat Lokasi"}</a>,
+    // area: (
+    //   <a
+    //     href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(service.address)}`}
+    //     target="_blank"
+    //     rel="noopener noreferrer"
+    //   >
+    //     Lihat Lokasi
+    //   </a>
+    // ),
+    detail: service.detail ||
+      "Tercantum dalam daftar fasilitas pengobatan untuk ODHIV pada leaflet KPA Kota Bandung TA 2026 (per Maret 2026). Konfirmasi layanan, jadwal, dan mekanisme rujukan sebelum berkunjung."
+  })),
 ];
+
 const navPublic = [{id:'home',label:'Beranda',icon:Globe},{id:'education',label:'Edukasi HIV',icon:BookOpen},{id:'kader',label:'Kader WPA',icon:GraduationCap},{id:'services',label:'Direktori layanan',icon:Stethoscope},{id:'events',label:'Agenda & kampanye',icon:CalendarDays},{id:'help',label:'Butuh bantuan?',icon:HeartHandshake}];
 const navInternal = [{id:'workspace',label:'Ringkasan',icon:LayoutDashboard},{id:'reports',label:'Laporan kegiatan',icon:ClipboardList},{id:'indicators',label:'Indikator program',icon:Activity}];
 function App(){
@@ -185,7 +386,7 @@ function App(){
   const goInternal = (id)=>{setInternal(true);setPage(id);setMobile(false);window.scrollTo({top:0,behavior:'smooth'})};
   const saveReport=(e)=>{e.preventDefault();if(!report.title.trim())return;const updated=[{...report,id:'DEMO-'+Date.now(),participants:Number(report.participants)||0,status:'Draft'} ,...reports];setReports(updated);localStorage.setItem('wpa-connect-demo-reports',JSON.stringify(updated));setReport({title:'',area:areas[0],date:new Date().toISOString().slice(0,10),participants:'',type:'Edukasi P2HIV'});setShowReportForm(false);setToast('Laporan contoh tersimpan di browser ini.');setTimeout(()=>setToast(''),3500)};
   return <div className="app-shell">
-    <header className="topbar"><button className="mobile-toggle icon-btn" onClick={()=>setMobile(!mobile)} aria-label="Buka menu">{mobile?<X/>:<Menu/>}</button><button className="brand" onClick={()=>goPublic('home')}><span className="brand-mark"><HeartHandshake size={25}/></span><span className="brand-copy"><b>WPA CONNECT</b><small>BANDUNG KULON</small></span></button><nav className="desktop-nav">{navPublic.slice(0,4).map(n=><button key={n.id} className={page===n.id&&!internal?'nav-active':''} onClick={()=>goPublic(n.id)}>{n.label}</button>)}</nav><button className="login-btn" onClick={()=>{setInternal(true);setPage('login');setMobile(false)}}><LockKeyhole size={16}/> Portal internal <ArrowRight size={15}/></button></header>
+    <header className="topbar"><button className="mobile-toggle icon-btn" onClick={()=>setMobile(!mobile)} aria-label="Buka menu">{mobile?<X/>:<Menu/>}</button><button className="brand" onClick={()=>goPublic('home')}><span className="brand-mark"><img src="/logo-wpa.png" alt="Logo WPA Connect" />{/*<HeartHandshake size={25}/>*/}</span><span className="brand-copy"><b>WPA CONNECT</b><small>BANDUNG KULON</small></span></button><nav className="desktop-nav">{navPublic.slice(0,4).map(n=><button key={n.id} className={page===n.id&&!internal?'nav-active':''} onClick={()=>goPublic(n.id)}>{n.label}</button>)}</nav><button className="login-btn" onClick={()=>{setInternal(true);setPage('login');setMobile(false)}}><LockKeyhole size={16}/> Portal internal <ArrowRight size={15}/></button></header>
     {mobile&&<div className="mobile-nav">{navPublic.map(n=><button key={n.id} onClick={()=>goPublic(n.id)}><n.icon size={18}/>{n.label}<ChevronRight size={16}/></button>)}<button onClick={()=>{setInternal(true);setPage('login');setMobile(false)}}><LockKeyhole size={18}/> Portal internal <ChevronRight size={16}/></button></div>}
     {!internal&&<main>
       {page==='home'&&<>
@@ -206,7 +407,15 @@ function App(){
         {selectedModule ? <article className="kader-module-detail"><button className="back-link" onClick={()=>{setSelectedModule(null);setModuleQuiz('');setModuleQuizChecked(false)}}>← Kembali ke daftar modul</button><div className="module-detail-heading"><span className="module-letter">{selectedModule.letter}</span><div><span className="tag">{selectedModule.category}</span><h2>{selectedModule.title}</h2><p>{selectedModule.level} · {selectedModule.time}</p></div></div><h3>Tujuan belajar</h3><ul className="module-goals">{selectedModule.goals.map(g=><li key={g}>{g}</li>)}</ul><h3>Materi inti</h3><div className="module-content">{selectedModule.content.map((c,i)=><p key={i}>{c}</p>)}</div><div className="practice-panel"><span className="section-kicker">LATIHAN PRAKTIK</span><p>{selectedModule.practice}</p></div>{selectedModule.id==='hiv-dasar'&&<div className="module-quiz"><h3>Cek pemahaman</h3><p>Manakah pernyataan yang tepat?</p>{[{v:'a',t:'HIV menular melalui berbagi makanan.'},{v:'b',t:'Kader dapat mendiagnosis HIV berdasarkan gejala.'},{v:'c',t:'Kader memberi informasi yang tepat dan mengarahkan pertanyaan klinis ke tenaga kesehatan.'}].map(q=><label className="quiz-option" key={q.v}><input type="radio" name="module-quiz" checked={moduleQuiz===q.v} onChange={()=>{setModuleQuiz(q.v);setModuleQuizChecked(false)}}/>{q.t}</label>)}<button className="btn-secondary" disabled={!moduleQuiz} onClick={()=>setModuleQuizChecked(true)}>Periksa jawaban</button>{moduleQuizChecked&&<p className={moduleQuiz==='c'?'quiz-good':'quiz-bad'}>{moduleQuiz==='c'?'Benar. Kader memberikan edukasi dan membantu akses layanan, bukan mendiagnosis.':'Belum tepat. Pilihan yang tepat adalah pernyataan ketiga.'}</p>}</div>}<button className={completedModules.includes(selectedModule.id)?'btn-secondary':'btn-primary'} onClick={()=>markModuleComplete(selectedModule.id)}>{completedModules.includes(selectedModule.id)?<CheckCircle2 size={17}/>:<CheckSquare size={17}/>} {completedModules.includes(selectedModule.id)?'Tandai belum selesai':'Tandai modul selesai'}</button><div className="review-note"><Info size={17}/> Progres tersimpan di browser/perangkat ini saja, belum terhubung ke akun atau database bersama.</div></article>
         : <><div className="kader-stats"><div><BookOpen/><b>{kaderModules.length}</b><span>modul awal</span></div><div><Target/><b>6</b><span>area kompetensi utama</span></div><div><CheckCircle2/><b>{Math.round(completedModules.length/kaderModules.length*100)}%</b><span>progres lokal</span></div></div><div className="kader-tools"><div className="search-box"><Search size={18}/><input value={moduleSearch} onChange={e=>setModuleSearch(e.target.value)} placeholder="Cari modul atau kemampuan…"/><span>{visibleModules.length} modul</span></div><label className="kader-filter"><span>Kelompok materi</span><select value={moduleCategory} onChange={e=>setModuleCategory(e.target.value)}>{categories.map(c=><option key={c}>{c}</option>)}</select></label></div><div className="kader-module-grid">{visibleModules.map(m=><article className="kader-module-card" key={m.id}><div className="module-card-top"><span className="module-letter">{m.letter}</span><span className={m.level==='Wajib'?'tag tag-warning':'tag'}>{m.level}</span></div><small className="module-category">{m.category}</small><h3>{m.title}</h3><p>{m.summary}</p><div className="module-card-footer"><span><BookMarked size={14}/>{m.time}</span>{completedModules.includes(m.id)&&<span className="completed-label"><CheckCircle2 size={14}/> Selesai</span>}</div><button className="text-link" onClick={()=>{setSelectedModule(m);window.scrollTo({top:0,behavior:'smooth'})}}>Pelajari modul <ArrowRight size={15}/></button></article>)}</div><div className="soft-panel kader-next"><h3>Checklist sebelum turun ke lapangan</h3><ul><li>Tujuan dan sasaran kegiatan sudah jelas.</li><li>Materi sudah ditinjau dan sesuai audiens.</li><li>Koordinasi, penanggung jawab, serta jalur rujukan telah dikonfirmasi.</li><li>Dokumentasi menjaga privasi dan menggunakan persetujuan yang sesuai.</li><li>Format laporan dan bukti kegiatan sudah dipahami.</li></ul></div></>}
       </section>}
-      {page==='services'&&<section className="page-section"><PageIntro kicker="DIREKTORI LAYANAN" title="Temukan titik awal untuk mencari bantuan." desc="Informasi fasilitas di bawah ini adalah daftar awal. Alamat, jam layanan, kontak, dan layanan spesifik harus dikonfirmasi melalui kanal resmi sebelum dipublikasikan."/><div className="review-note"><ShieldCheck size={18}/> Direktori belum terverifikasi lengkap. Jangan mengandalkan halaman ini untuk keadaan medis darurat.</div><div className="search-box"><Search size={18}/><input value={search} onChange={e=>setSearch(e.target.value)} placeholder="Cari nama fasilitas atau wilayah…"/><span>{filteredServices.length} fasilitas</span></div><div className="service-grid">{filteredServices.map(s=><article className="service-card" key={s.name}><span className="service-icon"><Stethoscope size={23}/></span><span className="tag tag-warning">Perlu verifikasi</span><h3>{s.name}</h3><p className="service-area"><MapPin size={15}/>{s.area}</p><p>{s.detail}</p><div className="service-footer"><span><Info size={14}/> Kontak belum dicantumkan</span><ExternalLink size={16}/></div></article>)}</div><div className="soft-panel"><h3>Bagaimana memastikan informasi layanan?</h3><p>Gunakan situs atau nomor resmi fasilitas kesehatan, atau minta konfirmasi dari KPA/Puskesmas. Tambahkan kontak dan jadwal hanya setelah ada verifikasi.</p></div></section>}
+      {page==='services'&&<section className="page-section">
+      {/* Section Page Intro diubah deskripsinya */}
+        {/* <PageIntro kicker="DIREKTORI LAYANAN" title="Temukan titik awal untuk mencari bantuan." desc="Informasi fasilitas di bawah ini adalah daftar awal. Alamat, jam layanan, kontak, dan layanan spesifik harus dikonfirmasi melalui kanal resmi sebelum dipublikasikan."/> */}
+        <PageIntro kicker="DIREKTORI LAYANAN" title="Temukan titik awal untuk mencari bantuan." desc="Informasi fasilitas di bawah ini adalah daftar awal. Alamat, jam layanan, kontak, dan layanan spesifik."/>
+      {/* Section Review Note dinonaktifkan */}
+      {/* <div className="review-note">
+        <ShieldCheck size={18}/> Direktori belum terverifikasi lengkap. Jangan mengandalkan halaman ini untuk keadaan medis darurat.
+      </div> */}
+      <div className="search-box"><Search size={18}/><input value={search} onChange={e=>setSearch(e.target.value)} placeholder="Cari nama fasilitas atau wilayah…"/><span>{filteredServices.length} fasilitas</span></div><div className="service-grid">{filteredServices.map(s=><article className="service-card" key={s.name}><span className="service-icon"><Stethoscope size={23}/></span><span className="tag tag-warning">Perlu verifikasi</span><h3>{s.name}</h3><p className="service-area"><MapPin size={15}/>{s.area}</p><p>{s.detail}</p><div className="service-footer"><span><Info size={14}/> Kontak belum dicantumkan</span><ExternalLink size={16}/></div></article>)}</div><div className="soft-panel"><h3>Bagaimana memastikan informasi layanan?</h3><p>Gunakan situs atau nomor resmi fasilitas kesehatan, atau minta konfirmasi dari KPA/Puskesmas. Tambahkan kontak dan jadwal hanya setelah ada verifikasi.</p></div></section>}
       {page==='events'&&<section className="page-section"><PageIntro kicker="AGENDA & KAMPANYE" title="Ikuti gerakan warga yang peduli." desc="Informasi kegiatan WPA Bandung Kulon akan ditampilkan di sini setelah jadwal dan detailnya dikonfirmasi oleh pengelola."/><div className="review-note"><CalendarDays size={18}/> Jadwal pada contoh di bawah belum merupakan pengumuman resmi.</div><div className="event-list">{events.map((ev,i)=><article className="event-card" key={ev.title}><div className="event-date"><CalendarDays size={23}/><span>{i===2?'01 DES':'AGENDA'}</span></div><div className="event-info"><span className="tag">{ev.type}</span><h3>{ev.title}</h3><p>{ev.note}</p><div className="event-meta"><span><CalendarDays size={14}/>{ev.date}</span><span><MapPin size={14}/>{ev.place}</span></div></div><span className="event-state">Informasi awal</span></article>)}</div><div className="soft-panel"><h3>Ingin mengusulkan kegiatan?</h3><p>Koordinasikan usulan melalui pengelola WPA atau CO. Formulir publik untuk pengumpulan data pribadi belum disediakan.</p></div></section>}
       {page==='help'&&<section className="page-section"><PageIntro kicker="PUSAT BANTUAN" title="Mulai dari kebutuhan, utamakan keselamatan." desc="Panduan awal untuk mencari informasi, dukungan, dan layanan yang sesuai."/><div className="urgent-note"><span className="urgent-icon"><ShieldCheck size={22}/></span><div><b>Keadaan medis darurat atau bahaya langsung?</b><p>Jangan menunggu respons dari website ini. Hubungi layanan darurat setempat atau fasilitas kesehatan secara langsung.</p></div></div><div className="help-grid">{[{icon:Stethoscope,title:'Kebutuhan medis',body:'Hubungi fasilitas kesehatan atau tenaga kesehatan untuk saran klinis, tes, pengobatan, dan rujukan.'},{icon:HandHeart,title:'Dukungan sosial',body:'Koordinasikan kebutuhan melalui petugas atau mitra resmi yang sudah disepakati dan terverifikasi.'},{icon:ShieldCheck,title:'Privasi dan kerahasiaan',body:'Jangan kirim status HIV, dokumen medis, atau identitas pribadi melalui formulir publik atau perangkat bersama.'},{icon:Users,title:'Dukungan kader WPA',body:'Kader dapat membantu menghubungkan warga dengan informasi dan layanan sesuai prosedur yang disepakati.'}].map(x=><article className="help-card" key={x.title}><span className="feature-icon"><x.icon/></span><h3>{x.title}</h3><p>{x.body}</p></article>)}</div><div className="soft-panel"><h3>Kontak informasi KPA Kota Bandung</h3><p>Leaflet KPA Kota Bandung TA 2026 mencantumkan hotline WhatsApp <strong>0819-3121-9797</strong>.</p><p>Instagram: <strong>@kpakotabandung</strong> · TikTok: <strong>@kpakotabandung</strong>.</p><p>Pastikan nomor dan akun masih aktif sebelum mengirim pesan. Jangan mengirimkan status HIV, hasil tes, atau dokumen medis melalui kanal publik.</p></div><div className="soft-panel"><h3>Sebelum kanal bantuan resmi diaktifkan</h3><ul><li>Tetapkan penanggung jawab dan jam layanan.</li><li>Verifikasi kontak rujukan secara berkala.</li><li>Sepakati SOP persetujuan, pencatatan minimal, eskalasi, dan penghapusan data.</li><li>Jangan kumpulkan informasi HIV melalui halaman publik tanpa tata kelola memadai.</li></ul></div></section>}
     </main>}
